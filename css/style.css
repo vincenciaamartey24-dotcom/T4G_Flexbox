@@ -1,0 +1,40 @@
+html{ scroll-behavior: smooth; } /* SMOOTH SCROLL LIKE HER */
+
+*{ margin:0; padding:0; font-family:Arial; }
+
+header{
+    background:#d62828; 
+    color:white; 
+    display:flex; 
+    justify-content:space-between; /* logo left nav right */
+    padding:20px;
+    position:sticky; top:0;
+}
+
+nav a{
+    color:white; 
+    text-decoration:none; 
+    margin-left:20px;
+}
+nav a:hover{
+    color:yellow; /* HOVER GETS DARKER/BRIGHTER LIKE HER */
+    cursor:pointer; /* HAND CURSOR LIKE HER */
+}
+
+section{ padding:100px 20px; text-align:center; }
+
+.menu-container{ display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
+
+.menu-card{
+    width:300px; 
+    background:white; 
+    padding:15px; 
+    border-radius:10px;
+    box-shadow:0 2px 5px gray;
+}
+.menu-card:hover{
+    transform:translateY(-10px); /* LIFTS UP ON HOVER LIKE HER */
+    cursor:pointer;
+}
+
+.menu-card img{ width:100%; height:200px; object-fit:cover; border-radius:5px; }
